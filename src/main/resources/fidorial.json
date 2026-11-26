@@ -1,0 +1,20 @@
+{
+  "id": "vaultunlocked",
+  "name": "VaultUnlocked",
+  "version": "${plugin_version}",
+  "main": "${plugin_main_entrypoint}",
+  "authors": ["${plugin_author}"],
+  "depends": [],
+  "permissions": {
+    "vault.admin.info": {
+      "description": "View VaultUnlocked service information",
+      "regular": "FALSE",
+      "operator": "TRUE"
+    },
+    "vault.admin.convert": {
+      "description": "Convert balances between economy providers",
+      "regular": "FALSE",
+      "operator": "TRUE"
+    }
+  }
+}
