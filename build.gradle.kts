@@ -8,7 +8,7 @@ plugins {
 
 group = "net.cfh.vault"
 val vuApiVersion: String = providers.gradleProperty("plugin_version").get()
-val vuRelVersion: String = ".1"
+val vuRelVersion: String = ".0"
 version = vuApiVersion.plus(vuRelVersion)
 description = "VaultUnlocked is a Chat, Permissions & Economy API to allow plugins to more easily" +
         " hook into these systems without needing to hook each individual system themselves."

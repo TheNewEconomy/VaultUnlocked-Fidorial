@@ -9,6 +9,7 @@ import net.milkbowl.vault.fidorial.VaultUnlockedFidorial;
 import net.milkbowl.vault2.chat.ChatUnlocked;
 import net.milkbowl.vault2.economy.Economy;
 import net.milkbowl.vault2.permission.PermissionUnlocked;
+import net.milkbowl.vault2.protection.ProtectionUnlocked;
 
 import java.util.List;
 import java.util.function.Function;
@@ -35,6 +36,7 @@ public final class VaultInfoCommand {
           show(source, "Economy", services.findAll(Economy.class), Economy::getName);
           show(source, "Permission", services.findAll(PermissionUnlocked.class), PermissionUnlocked::getName);
           show(source, "Chat", services.findAll(ChatUnlocked.class), ChatUnlocked::getName);
+          show(source, "Protection", services.findAll(ProtectionUnlocked.class), ProtectionUnlocked::getName);
 
           return Command.SINGLE_SUCCESS;
         }).build();
